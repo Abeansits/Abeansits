@@ -23,3 +23,7 @@ I build tools for people who work with coding agents.
 ## Fun
 
 - **[One rules file](https://gist.github.com/Abeansits/a0e92e5386b0a812b5b4dd0f3bf5ab40)** — Symlink `AGENTS.md` into the filenames every coding agent expects.
+
+---
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Abeansits&theme=1)](https://git-wrapped.com/profiles/Abeansits?theme=1)
